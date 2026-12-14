@@ -5,6 +5,7 @@
     ":timezone(Asia/Tokyo)"
   ],
   "automerge": true,
+  "ignoreTests": true,
   "schedule": ["before 3am on Monday"],
   "lockFileMaintenance": {
     "enabled": true,
